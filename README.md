@@ -1,9 +1,9 @@
 # Trabajo-Integrador-Final-de-C
 
 # - Integrantes:
-  Alvarado Rolón, Analuz Agustina
-  Lezcano Olmedo, Liz Rebeca
-  Mayol, Ana Paula
+- Alvarado Rolón, Analuz Agustina
+- Lezcano Olmedo, Liz Rebeca
+- Mayol, Ana Paula
   
 # - Comisión: 
   D K1.4
@@ -73,3 +73,6 @@ Tras apagar sus motores de ascenso, la nave Orion es inyectada en una órbita te
 
   - Para los cálculos de Física y MCU:
     **Formular analíticamente v, T, ac y la desviación lateral para la nave de Orion a 192km.**
+    
+  - Para correcciones de errores:
+    **¿Nos ayudas a revisar la sintaxis de nuestro código en C? Estamos teniendo dudas con el uso de punteros, estructuras y cómo leer datos sin que tire error el compilador**
