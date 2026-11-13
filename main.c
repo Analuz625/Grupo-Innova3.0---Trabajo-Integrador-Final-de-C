@@ -22,7 +22,8 @@ int main(void) {
         printf("=============================================\n");
         
         opcion = leer_entero("Seleccione una opcion (1-4): ", 1, 4);
- switch (opcion) {
+        
+        switch (opcion) {
             case 1: {
                 ParametrosOrbita p_defecto = {192000.0, 33000.0};
                 ResultadosOrbita r_defecto;
@@ -56,3 +57,33 @@ int main(void) {
                 }
                 pausar();
                 break;
+            }
+            case 3: {
+                if (cantidad_simulaciones == 0) {
+                    printf("\n[INFO] Aun no se han ejecutado simulaciones en esta sesion.\n");
+                } else {
+                    printf("\n==================================================\n");
+                    printf("             HISTORIAL DE SIMULACIONES            \n");
+                    printf("==================================================\n");
+                    for (int i = 0; i < cantidad_simulaciones; i++) {
+                        printf("[%d] Altitud: %.0f m | Vel: %.2f m/s | Periodo: %.2f min\n",
+                               i + 1,
+                               historial_parametros[i].altitud_m,
+                               historial_resultados[i].v_orbital_ms,
+                               historial_resultados[i].periodo_min);
+                    }
+                }
+                pausar();
+                break;
+            }
+            case 4:
+                printf("\nSaliendo del simulador... ¡Buen trabajo!\n");
+                break;
+        }
+
+    } while (opcion != 4);
+
+    return 0;
+}
+
+        
