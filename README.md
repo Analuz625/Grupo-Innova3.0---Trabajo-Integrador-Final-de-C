@@ -76,3 +76,9 @@ Tras apagar sus motores de ascenso, la nave Orion es inyectada en una órbita te
     
   - Para correcciones de errores:
     **¿Nos ayudas a revisar la sintaxis de nuestro código en C? Estamos teniendo dudas con el uso de punteros, estructuras y cómo leer datos sin que tire error el compilador**
+
+
+# Link al video subido a Youtube:
+https://www.youtube.com/watch?v=YGjSBVFhxtM
+
+
