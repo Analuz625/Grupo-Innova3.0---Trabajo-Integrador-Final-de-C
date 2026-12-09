@@ -1,3 +1,4 @@
+#ifndef VALIDACIONES_H
 #define VALIDACIONES_H
 
 int leer_entero(const char *mensaje, int min, int max); // Lee un entero de la consola con validacion de rango
